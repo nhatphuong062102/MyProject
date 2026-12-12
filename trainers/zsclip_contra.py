@@ -44,6 +44,7 @@ CUSTOM_TEMPLATES = {
     "BTXRD": "a photo of a {}, a type of bone tumor",
     "MixOOD": "a photo of a {}, a type of bone tumor",
     "OtherOOD": "a photo of a {}, a type of bone tumor",
+    "OtherOOD2": "a photo of a {}, a type of bone tumor",
     "CrossOOD": "a photo of a {}, a type of bone tumor",
     "CrossOOD2": "a photo of a {}, a type of bone tumor",
 }
