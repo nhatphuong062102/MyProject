@@ -42,6 +42,7 @@ CUSTOM_TEMPLATES = {
     "RFMiD": "a photo of a {}, a type of fundus disease.",
     "ISIC2": "a photo of a {}, a type of skin disease.",
     "BTXRD": "a photo of a {}, a type of bone tumor",
+    "BTXRD2": "a photo of a {}, a type of bone tumor",
     "MixOOD": "a photo of a {}, a type of bone tumor",
     "OtherOOD": "a photo of a {}, a type of bone tumor",
     "OtherOOD2": "a photo of a {}, a type of bone tumor",
