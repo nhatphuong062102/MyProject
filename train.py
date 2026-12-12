@@ -13,6 +13,7 @@ import datasets.BTXRD
 import datasets.MixOOD
 import datasets.OtherOOD
 import datasets.CrossOOD
+import datasets.CrossOOD2
 torch.cuda.empty_cache()
 
 from datetime import datetime  #new

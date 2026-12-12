@@ -45,6 +45,7 @@ CUSTOM_TEMPLATES = {
     "MixOOD": "a photo of a {}, a type of bone tumor",
     "OtherOOD": "a photo of a {}, a type of bone tumor",
     "CrossOOD": "a photo of a {}, a type of bone tumor",
+    "CrossOOD2": "a photo of a {}, a type of bone tumor",
 }
 
 def entropy_select_topk(p, top_k, label, num_of_local_feature=196):
