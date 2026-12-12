@@ -12,6 +12,7 @@ import datasets.Dermnet
 import datasets.BTXRD
 import datasets.MixOOD
 import datasets.OtherOOD
+import datasets.CrossOOD
 torch.cuda.empty_cache()
 
 from datetime import datetime  #new
