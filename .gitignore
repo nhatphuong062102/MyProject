@@ -133,3 +133,4 @@ dmypy.json
 debug.sh
 #data/
 #Dassl.pytorch/
+split_fewshot/
