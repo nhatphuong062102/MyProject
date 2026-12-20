@@ -134,3 +134,5 @@ debug.sh
 #data/
 #Dassl.pytorch/
 split_fewshot/
+data/BTXRD2/preprocessed.pkl
+data/CrossOOD2/preprocessed.pkl
