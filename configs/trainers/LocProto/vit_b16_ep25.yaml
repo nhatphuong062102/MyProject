@@ -24,8 +24,9 @@ OPTIM:
   WARMUP_MIN_LR: 1e-6
 
 TRAIN:
-  PRINT_FREQ: 14
+  PRINT_FREQ: 10
 # 7class: 14
+# 5class: 10
 # 4class: 8
 
 MODEL:
