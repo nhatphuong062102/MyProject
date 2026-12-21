@@ -12,8 +12,8 @@ import datasets.Dermnet
 import datasets.BTXRD
 import datasets.BTXRD2
 import datasets.MixOOD
-import datasets.OtherOOD
-import datasets.OtherOOD2
+# import datasets.OtherOOD
+# import datasets.OtherOOD2
 import datasets.CrossOOD
 import datasets.CrossOOD2
 torch.cuda.empty_cache()
