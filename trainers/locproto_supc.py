@@ -794,7 +794,8 @@ class LocProto(TrainerX):
             if self.cfg.use_refined:
                 output = output_local + 0.08 * output
             else:
-                output = output_local
+                output = output_local.clone()     #Nếu không clone() thì cả hai cùng trỏ 1 chỗ, hai dòng chia bên dưới sẽ thành chia 10.000
+                # output = output_local
             output /= 100.0
             output_local /= 100.0
 
